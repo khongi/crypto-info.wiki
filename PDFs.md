@@ -1,0 +1,2 @@
+[Spec](https://raw.githubusercontent.com/wiki/khongi/crypto-info/docs/spec_crypto-info.pdf)
+[Project Setup](https://raw.githubusercontent.com/wiki/khongi/crypto-info/docs/project-setup_crypto-info.pdf)
