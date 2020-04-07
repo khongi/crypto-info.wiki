@@ -33,17 +33,17 @@ Nincs előre megadott design
 
 **Content wireframe**
 
-![Drawer](/images/content_framed/Drawer.png)
-![List](/images/content_framed/List.png)
-![Details](/images/content_framed/Details.png)
-![About](/images/content_framed/About.png)
+[[images/content_framed/Drawer.png]]
+[[images/content_framed/List.png]]
+[[images/content_framed/Details.png]]
+[[images/content_framed/About.png]]
 
 **Lo-Fi wireframe**
 
-![Drawer](/images/lo-fi_framed/Drawer.png)
-![List](/images/lo-fi_framed/List.png)
-![Details](/images/lo-fi_framed/Details.png)
-![About](/images/lo-fi_framed/About.png)
+[[images/lo-fi_framed/Drawer.png]]
+[[images/lo-fi_framed/List.png]]
+[[images/lo-fi_framed/Details.png]]
+[[images/lo-fi_framed/About.png]]
 
 #### Eszköz típus
 
@@ -115,7 +115,7 @@ Következő adatokat kell megjeleníteni:
 
 ## Use Case
 
-![UseCase](/images/diagrams/use-case.png)
+[[images/diagrams/use-case.png]]
 
 ## User Story-k
 
